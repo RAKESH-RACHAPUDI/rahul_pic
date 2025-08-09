@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Rahul</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      max-width: 400px;
+      width: 90%;
+      flex-direction: column;
+      text-align: center;
+      animation: fadeIn 1.2s ease-in-out;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      padding-bottom: 15px;
+      background-size: cover;
+      background-position: center;
+      margin: 20px;
+      border: 1px solid #e0e0e0;
+      box-sizing: border-box;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-bottom: 2px solid #f0f0f0;
+    }
+
+    .card h2 {
+      margin: 15px 0 5px;
+      color: #333;
+    }
+
+    .card p {
+      color: #555;
+      margin: 5px 15px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .highlight {
+      color: #2b7a78;
+      font-weight: bold;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        max-width: 95%;
+      }
+      .card h2 {
+        font-size: 20px;
+      }
+      .card p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Replace this placeholder image URL with Rahul's real photo path -->
+    <img src="./ChatGPT Image Aug 9, 2025, 09_26_39 PM.png" alt="Rahul's Photo">
+    <h2>Rahul</h2>
+    <p class="highlight">Studying: 8th Class</p>
+    <p class="highlight">School: St. Joseph School</p>
+    <p>
+      Rahul is a <span class="highlight">bright, kind-hearted</span> and 
+      <span class="highlight">highly motivated</span> student who always shows
+      great dedication towards learning. He is known for his 
+      <span class="highlight">positive attitude</span>, 
+      <span class="highlight">respect for others</span>, and 
+      <span class="highlight">creative thinking</span>.
+    </p>
+    
+  </div>
+
+</body>
+</html>
